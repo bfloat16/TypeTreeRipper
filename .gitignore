@@ -1,0 +1,10 @@
+build/
+.cmake/
+.vs/
+artifacts/
+compile_commands.json
+.cache/
+.vscode/
+obj
+bin
+*.csproj.user

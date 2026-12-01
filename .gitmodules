@@ -1,0 +1,8 @@
+[submodule "thirdparty/wil"]
+	path = thirdparty/wil
+	url = https://github.com/microsoft/wil.git
+	shallow = true
+[submodule "thirdparty/detours"]
+	path = thirdparty/detours
+	url = https://github.com/microsoft/Detours.git
+	shallow = true
